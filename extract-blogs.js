@@ -5,8 +5,8 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const SITE_URL = process.env.SITE_URL;
-const POSTS_API = `${SITE_URL}${process.env.POSTS_API}`;
-const CATEGORIES_API = `${SITE_URL}${process.env.CATEGORIES_API}`;
+const POSTS_API = `${SITE_URL}/wp-json/wp/v2/posts`;
+const CATEGORIES_API = `${SITE_URL}/wp-json/wp/v2/categories`;
 const PER_PAGE = parseInt(process.env.PER_PAGE, 10);
 const CSV_FILE = process.env.CSV_FILE;
 

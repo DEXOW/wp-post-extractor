@@ -15,8 +15,6 @@ npm install
 2) Create a `.env` in the project root:
 ```
 SITE_URL="https://example.com"
-POSTS_API="/wp-json/wp/v2/posts"
-CATEGORIES_API="/wp-json/wp/v2/categories"
 PER_PAGE=100
 CSV_FILE="blogs.csv"
 ```
